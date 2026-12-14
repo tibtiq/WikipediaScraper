@@ -8,8 +8,5 @@ on:
     branches: [ main ] # Only runs when a PR targets the main branch
 
 jobs:
-  formatter-and-linter:
-    uses: tibtiq/python-linters/.github/workflows/formatter_and_linter.yml@main
-
-  tests:
-    uses: tibtiq/python-linters/.github/workflows/tests.yml@main
+  python-ci:
+    uses: tibtiq/.github/.github/workflows/python-ci.yaml@main
